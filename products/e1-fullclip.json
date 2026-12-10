@@ -1,7 +1,7 @@
 {
   "product": "E1 Full Clip for Notion",
   "status": "in_costruzione",
-  "generated_at": "2026-12-09T16:49:53.526Z",
+  "generated_at": "2026-12-10T18:18:17.313Z",
   "sources": {
     "polar": {
       "available": true,
@@ -18,7 +18,7 @@
         "committed_monthly_recurring_revenue": 0,
         "trial_committed_monthly_recurring_revenue": 0,
         "average_revenue_per_user": 0,
-        "checkouts": 3,
+        "checkouts": 4,
         "succeeded_checkouts": 0,
         "churned_subscriptions": 0,
         "churn_rate": 0,
@@ -73,7 +73,7 @@
     "cloudflare": {
       "available": true,
       "worker_7d": {
-        "requests": 950,
+        "requests": 623,
         "errors": 0
       },
       "errors": null
