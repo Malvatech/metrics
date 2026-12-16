@@ -1,14 +1,14 @@
 {
   "product": "E2 TabSill",
   "status": "pubblicato",
-  "generated_at": "2026-12-14T20:44:14.273Z",
+  "generated_at": "2026-12-16T00:16:16.253Z",
   "sources": {
     "polar": {
       "available": true,
       "products": 1,
       "orders_total": 1,
       "revenue_cents": 0,
-      "checkouts_total": 12
+      "checkouts_total": 13
     },
     "chrome_web_store": {
       "available": false,
