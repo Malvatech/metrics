@@ -1,7 +1,7 @@
 {
   "product": "E1 Full Clip for Notion",
   "status": "in_costruzione",
-  "generated_at": "2026-12-29T11:03:43.977Z",
+  "generated_at": "2026-12-30T10:48:56.572Z",
   "sources": {
     "polar": {
       "available": true,
@@ -73,7 +73,7 @@
     "cloudflare": {
       "available": true,
       "worker_7d": {
-        "requests": 585,
+        "requests": 457,
         "errors": 0
       },
       "errors": null
